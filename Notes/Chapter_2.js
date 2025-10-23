@@ -1,21 +1,8 @@
-let sentence = 'hello world'
-
-//sentence = 'My Mom'
-
-//number_of_eggs = 3
-true && false //this are booleans
-let friends = {
-    james :'is super cool' ,
-    lucy : 'isn \'t so cool' ,
-number_of_eggs: sentence
+'Hello world'
+function myfirstfuntion(value , secoundValue){
+    console.log(value * secoundValue)
 }
-let example_array = [1, 2 ,3 ,4 ,5 ,6 ,7 ,3454]
-
-
-
-function myFirstFunction() {
-
-console.log(example_array)
-}
-
-myFirstFunction()
+//console.log(console)
+myfirstfuntion(3 ,5)
+myfirstfuntion(0 ,6)
+myfirstfuntion(4 ,9)
